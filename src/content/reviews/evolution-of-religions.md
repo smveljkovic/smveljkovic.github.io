@@ -77,10 +77,12 @@ rights:
     fullName: "Creative Commons Attribution 4.0 International"
     url: "https://creativecommons.org/licenses/by/4.0/"
 
-citationHtml: 'Veljkovic, Stevan. Review of <i>The Evolution of
-Religions: A History of Related Traditions</i>, by Lance Grande. <i>LSE
-Review of Books</i> (blog). LSE Blogs, 18 July 2024. <a
-href="https://blogs.lse.ac.uk/lsereviewofbooks/2024/07/18/book-review-the-evolution-of-religions-lance-grande/">https://blogs.lse.ac.uk/lsereviewofbooks/2024/07/18/book-review-the-evolution-of-religions-lance-grande/</a>.'
+citationHtml: >-
+  Veljkovic, Stevan. Review of <i>The Evolution of
+  Religions: A History of Related Traditions</i>, by Lance Grande. <i>LSE
+  Review of Books</i> (blog). LSE Blogs, 18 July 2024. <a
+  href="https://blogs.lse.ac.uk/lsereviewofbooks/2024/07/18/book-review-the-evolution-of-religions-lance-grande/">
+  https://blogs.lse.ac.uk/lsereviewofbooks/2024/07/18/book-review-the-evolution-of-religions-lance-grande/</a>.
 
 reuseNoteHtml: "Made available here under <a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0</a>."
 modificationNote: "Wordings are unmodified and basic textual formatting has been recreated; page furniture and elements native to the LSE Blogs page have been omitted."

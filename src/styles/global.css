@@ -52,7 +52,7 @@ body.text-page .site-main {
 
     --bib-indent: 2em;
     --font-sans: "Case VAR SV", Arial, Helvetica, sans-serif;
-    --font-serif: ff-meta-serif-web-pro, serif;
+    --font-serif: "Literata Variable", Georgia, serif;
     --font-ipa: Arial, Helvetica, sans-serif;
 
     --review-serif-size: clamp(1.125rem, 2.5vmin, 1.5rem);
@@ -784,7 +784,7 @@ div.review_text,
 
 p.Details {
     color: #FFFFFF;
-    font-family: ff-meta-serif-web-pro, serif;
+    font-family: var(--font-serif);
     /* minus 30% base .name */
     font-size: clamp(1.575rem, 5.6vmin, 2.0125rem);
     font-style: normal;
@@ -861,7 +861,7 @@ h1.Name {
 
 .pronunciation {
     color: #FFFFFF;
-    font-family: ff-meta-serif-web-pro, serif;
+    font-family: var(--font-serif);
     /* minus 40% base .name */
     font-size: calc(clamp(1.35rem, 4.8vmin, 1.725rem) - 20%);
     font-style: normal;
@@ -922,7 +922,7 @@ p.BibEntry, p.CVEntry {
 
 p.BibNote {
     color: white;
-    font-family: ff-meta-serif-web-pro, serif;
+    font-family: var(--font-serif);
     text-indent: 36px;
     font-size: 2vw;
 
@@ -985,7 +985,7 @@ p.review_source_book {
 
 div.review_text, #writings, #cv {
     color: white;
-    font-family: ff-meta-serif-web-pro, serif;
+    font-family: var(--font-serif);
     font-size: clamp(1.125rem, 2.5vmin, 1.5rem);
     /*margin-left: 4%;*/;
     display: grid;

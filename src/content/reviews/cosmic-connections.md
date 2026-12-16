@@ -56,8 +56,8 @@ publishedReview:
       - "1368-4310"
       - "1461-7137"
     publisher:
-        name: "Sage Publications"
-        url: "https://www.sagepub.com/"
+      name: "Sage Publications"
+      url: "https://www.sagepub.com/"
 
   volume:
     number: "28"
@@ -73,7 +73,7 @@ publishedReview:
   publisher:
     name: "Sage Publications"
     url: "https://www.sagepub.com/"
-    
+
 showFirstPublishedOnlineNote: true
 
 rights:
@@ -83,7 +83,7 @@ rights:
     name: "Stevan Veljkovic"
     id: "https://orcid.org/0000-0002-2599-3227"
     orcid: "https://orcid.org/0000-0002-2599-3227"
-    
+
 
 reviewDek:
   workTitle: "Cosmic Connections"
@@ -91,14 +91,14 @@ reviewDek:
   creatorName: "Charles Taylor"
 
 pdf: "/publications/reviews/cosmic-connections/veljkovic-review-cosmic-connections.pdf"
-    
+
 image: "/images/publications/reviews/cosmic-connections/reviewed-work/cover.jpg"
 
-citationHtml: 'Veljkovic, Stevan. Review of <i>Cosmic Connections: Poetry in the
-Age of Disenchantment</i>, by Charles Taylor. <i>European Journal of Social
-Theory</i> 28, no. 2 (2025): 339–42. <a
-href="https://doi.org/10.1177/13684310241249684">https://doi.org/10.1177/
-13684310241249684</a>.'
+citationHtml: >-
+  Veljkovic, Stevan. Review of <i>Cosmic Connections: Poetry in the
+  Age of Disenchantment</i>, by Charles Taylor. <i>European Journal of Social
+  Theory</i> 28, no. 2 (2025): 339–42. <a
+  href="https://doi.org/10.1177/13684310241249684">https://doi.org/10.1177/13684310241249684</a>.
 
 version: "Author’s Original Manuscript"
 openingVersionNote: "Author’s Original Manuscript"
@@ -129,18 +129,18 @@ Disenchantment</i>.
     </p>
     <p class="counter" id="1">[&#8239;1&#8239;]</p>
     <p class="review_par">In the closing paragraphs of this colossal new work by Charles Taylor, readers are reminded that the book ‘was conceived as a companion study to my <i>The Language Animal</i> [2016]’ (p.&nbsp;597). As <i>Cosmic Connections</i> was adumbrated in notes and remarks throughout that earlier book, many readers will now have been looking forward to its release for the better part of a decade. In many respects, <i>Connections</i> is akin to those major works of Taylor’s, <i>Sources of the Self</i> (1989) and <i>A Secular Age</i> (2007), giving <i>Language Animal</i> somewhat the air of a prolegomenon. In picking up the genealogical approach of <i>Sources</i> and <i>Secular Age</i> – of which it has been customary to use the word ‘magisterial’, with reference both to masterfulness and topics of cultural and social ‘magisteria’ – <i>Connections</i> is a return to form for Taylor. With 60 years having now passed since the publication of Taylor’s first book, <i>The Explanation of Behaviour</i> (1964), <i>Connections</i> is a worthy milestone in an extraordinary career.</p>
-  
-   
+
+
 
   <p class="counter">[&#8239;2&#8239;]</p>
   <p class="review_par">Though difficult to precis, <i>Connections</i> continues Taylor’s long-standing project of philosophical anthropology, posing the question ‘whether [the] aspiration to connection is not a human constant&nbsp;.&nbsp;.&nbsp;. albeit taking very different forms in different epochs and cultures’ (p. &nbsp;257). Taylor’s concern here is connection in the modern era, and his starting point is German Romanticism, by which he means a literary movement of the 1790s, ‘when the previously viable form of cosmic connection became unviable’ (p.&nbsp;x). Taylor sees the German Romantics as contending with modern disenchantment at its onset; for them, Taylor thinks, poetry was a means of <i>re</i>connecting with an extant but occluded cosmic order. <i>Connections</i> pursues this theme through a synthesis of social thought and philosophy of language, in which Taylor brings his concept of ‘subtler languages’ (a borrowing from the literary scholar Earl Wasserman [pp.&nbsp;30–31]) together with a fuller and more nuanced articulation of what he once termed the ‘malaise of modernity’ (the titular subject of his 1991 Massey Lectures). As mentioned above, the method here is a genealogical itinerary a la Secular Age, but one in which the waypoints are poets and poetry. As Taylor puts it, he is ‘following the poetic discoveries / inventions of epiphanic languages, which have come in the wake of the Romantic period’ (p.&nbsp;137). For Taylor, tracing these developments can reveal something about the nature of human being.</p> 
 
   <p class="counter">[&#8239;3&#8239;]</p>
   <p class="review_par">In Taylor’s genealogy, connection was ‘originally framed [i.e., with the German Romantics] as recovering contact with a continuing cosmic order’ (p.&nbsp;494). But over decades and across different national contexts, the felt sense of ‘cosmic order’ fades while the longing for reconnection remains. Thus, while the worldview of the Romantics is radically different from our own, Taylor supposes that ‘[the] distinction between dead, “blind” uses of language, and truly revelatory, insightful ones which restore contact, continues after the Romantic period, and up to our time’ (p.&nbsp;41). Accordingly, the first three chapters of Connections (Part I) are largely an overview of German Romanticism and, as Taylor sees it, its aim of restoring connection with cosmic order. These 100-odd pages read like classic Taylor, but what follows is something quite new, with Parts II–V organized according to thematic analysis of particular poets. The poetry here is English, French, and German (French and German texts appear in the original followed by English translation, which is one factor in the book’s considerable length). The trajectory that Taylor traces connects German Romanticism, French Symbolism, and literary modernism, with reference along the way to figures who defy easy classification, such as the English poet and Jesuit priest Gerard Manley Hopkins (1844–1889) and luminaries like German landscape painter Caspar David Friedrich (1774–1840) and the Romantic composer Ludwig van Beethoven (1770–1827). Although the focus here is poetry, Taylor uses the leitmotifs of connection and disenchantment to comment on topics throughout the sweep of Western art, culture, and thought since the early-nineteenth century.</p>
-  
+
   <p class="counter">[&#8239;4&#8239;]</p>
   <p class="review_par">Taylor’s poets are on the whole familiar names. The poetry chapters (from Part II) begin with Friedrich Hölderlin (1770–1843) and Novalis (1772–1801) in Germany, alongside William Wordsworth (1770–1850) in England, and a poetry that ‘offers the experience of order without claiming the confirmation of its truth that an underlying story (theistic or other) would give it’ (p.&nbsp;138). Moving through the second-generation English Romantics Percy Bysshe Shelley (1792–1822) and John Keats (1795–1821), Taylor outlines a fissiparous development by which the Romantics’ conception of cosmic order undergoes a metamorphosis in two directions – into the recognisably contemporary ideas of both ‘history’ and ‘Nature’ as access points to transcendence. The late-nineteenth century (Part III), with Hopkins and Rainer Maria Rilke (1875–1926), marks a kind of caesura at the maturation of ‘epistemic retreat’ (on which, more below). The itinerary then reverses chronologically, picking up (in Part IV) with French poets Charles Baudelaire (1821–1867) and Stéphane Mallarmé (1842–1898) before concluding (Part V) with the modernism of Anglo-American poet and critic T. S. Eliot (1888–1965) and the post-war reflections of Polish-American Nobel laureate Czesław Miłosz (1911–2004). From here the two concluding chapters (Part VI) deal with contemporary possibilities – and foreclosures – of connection.</p>
-            
+
   <p class="counter">[&#8239;5&#8239;]</p>    
   <p class="review_par">For those wondering whether it is necessary to read <i>Language Animal</i> before taking up <i>Connections</i>, the answer is no. The two books might be thought of in terms of theory (<i>Language Animal</i>) and practice (<i>Connections</i>). As Taylor says, ‘the view of language which I develop in The Language Animal was built around this theory [of language], which was elaborated in the milieu which came together in the 1790s in Germany (to a large degree in Jena)’ (p.&nbsp;598). Although there are some sections of <i>Connections</i> for which readers will find it helpful to know the earlier book – such as the chapter on Mallarmé, which contains references to ‘Cratylan’ language – <i>Connections</i> is not a sequel. The theory of language that links the books has its core a (somewhat recondite) notion of ‘ontic indeterminacy’ (p.&nbsp;39): briefly, the idea that an experience of contact may precede any language or encoding for that with which contact is being made. Where <i>Language Animal</i> theorises ontic indeterminacy as a built-in feature, as it were, of language generally, <i>Connections</i> explores how poets have used ontic indeterminacy in language to cope with modernity’s constraints – or, with the ‘immanent frame’ (p.&nbsp;260), to use one of Taylor’s influential formulations.</p>
 

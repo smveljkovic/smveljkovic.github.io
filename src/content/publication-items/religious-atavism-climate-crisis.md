@@ -4,10 +4,11 @@ draft: false
 title: "Religious atavism and the climate crisis, with reference to Taylor and Rorty on liberalism"
 itemType: "thesis"
 
-citationHtml: 'Veljkovic, Stevan. ‘Religious atavism and the
-climate crisis, with reference to Taylor and Rorty on liberalism.’ PhD
-thesis, University of Oxford, 2023. <a
-href="https://doi.org/10.5287/ora-4rjoobkvk">https://doi.org/10.5287/ora-4rjoobkvk</a>.'
+citationHtml: >-
+  Veljkovic, Stevan. ‘Religious atavism and the
+  climate crisis, with reference to Taylor and Rorty on liberalism.’ PhD
+  thesis, University of Oxford, 2023. <a
+  href="https://doi.org/10.5287/ora-4rjoobkvk">https://doi.org/10.5287/ora-4rjoobkvk</a>.
 
 publicationList:
   year: 2023

@@ -117,7 +117,7 @@ Stevan Veljkovic, University of Oxford
 <p class="review_par">Inasmuch as Jaeggi is chiefly addressing critical theorists in the domain of Marxist-Hegelian shibboleths, <i>Progress and Regression</i> is at its core about the present state of left-wing political philosophy. Jaeggi’s internecine concerns come into full view in the closing discussion, in which she recommends her regression model for its recognition of ‘a common situation, not just various competing and colliding interest groups’ (167). Jaeggi’s ‘common situation’ is close in meaning to Charles Taylor’s ‘social imaginary’—elsewhere Jaeggi refers to ‘the fundamental social epistemology and social ontology that make certain institutions and practices possible or impossible, conceivable or inconceivable, in the first place’ (54– 55). In invoking an underlying, proto-discusive level of social agreement, Jaeggi broaches the notion (unforgiveable to many of her interlocutors) that theory might transcend the political.</p>
 
 <p class="counter">[&#8239;6&#8239;]</p>
-<p class="review_par">But despite Jaeggi’s adumbration of a wider discourse, Progress and Regression has little new to say about actual political issues. On far-right populism, Jaeggi hardly goes beyond the references to David Goodhart and Arlie Hochschild that have been standard for a decade (210).
+<p class="review_par">But despite Jaeggi’s adumbration of a wider discourse, <i>Progress and Regression</i> has little new to say about actual political issues. On far-right populism, Jaeggi hardly goes beyond the references to David Goodhart and Arlie Hochschild that have been standard for a decade (210).
  <sup id="fnref-2">
     <a href="#fn-2" role="doc-noteref" aria-label="Footnote 2">2</a>
   </sup>

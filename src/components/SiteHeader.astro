@@ -3,6 +3,8 @@ import {primaryNav, type NavItem} from "../data/navigation";
 
 const pathname = Astro.url.pathname;
 
+const isHome = pathname === "/";
+
 function isCurrent(item: NavItem) {
     const matches = item.match ?? [item.href];
     return matches.some((prefix) => pathname === prefix ||
@@ -12,9 +14,11 @@ function isCurrent(item: NavItem) {
 
 <header class="site-header">
     <div class="site-header__inner">
+    {!isHome && (
         <a class="site-header__brand" href="/" aria-label="Stevan Veljkovic home">
             Stevan Veljkovic
         </a>
+    )}
 
         <nav class="site-header__nav" aria-label="Primary">
             <ul class="site-header__nav-list">

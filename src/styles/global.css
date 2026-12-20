@@ -53,7 +53,8 @@ body.text-page .site-main {
     --bib-indent: 2em;
     --font-sans: "Case VAR SV", Arial, Helvetica, sans-serif;
     --font-serif: "Literata Variable", Georgia, serif;
-    --font-ipa: Arial, Helvetica, sans-serif;
+    --font-serif-bold-weight: 625;
+    --font-ipa: "Source Sans 3 Variable", sans-serif;
 
     --review-serif-size: clamp(1.125rem, 2.5vmin, 1.5rem);
     --review-case-scale: 0.8;
@@ -70,12 +71,13 @@ body.text-page .site-main {
 
 .pronunciation__ipa {
     font-family: var(--font-ipa);
+    font-weight: 450;
     white-space: nowrap;
 }
 
-.home-card .pronunciation__ipa {
+/*.home-card .pronunciation__ipa {
     font-size: calc(clamp(1.215rem, 4.32vmin, 1.5525rem) - 20%);
-}
+}*/
 
 
 .pronunciation-page {
@@ -108,12 +110,8 @@ body.text-page .site-main {
     margin-bottom: 0;
 }
 
-.pronunciation-page__name {
-    font-family: var(--font-sans);
-    font-weight: 700;
-}
-
-.pronunciation-page__transcription {
+.pronunciation-page .pronunciation-page__transcription {
+    font-size: clamp(1.25rem, 3.2vmin, 1.65rem);
     text-align: left;
 }
 
@@ -593,26 +591,33 @@ div.review_text {
     font-weight: 700;
 }
 
+div.review_text strong,
+div.review_text b,
+.review_header strong,
+.review_header b {
+    font-weight: var(--font-serif-bold-weight);
+}
+
+a {
+    text-decoration-color: #fff;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    text-decoration-skip-ink: auto;
+}
+
 a:link {
     color: hsla(213, 78%, 65%, 1);
-    text-decoration-color: #fff;
-    text-decoration-thickness: 7%;
-    text-underline-offset: 0.16em;
 }
 
 a:visited {
-    color: hsla(270, 50%, 70%, 1);
-    text-decoration-color: #fff;
+    color: hsla(270, 50%, 78%, 1);
 }
 
 a:hover,
 a:visited:hover {
     color: inherit;
     text-decoration: underline;
-    text-decoration-thickness: 7%;
     text-decoration-color: hsla(213, 78%, 65%, 1);
-    text-decoration-skip-ink: auto;
-    text-underline-offset: 0.16em;
 }
 
 a:active {
@@ -744,7 +749,7 @@ div.review_text,
     --home-detail-leading: 1.32;
     --home-name-to-detail: 0.42em;
     --home-detail-stack-gap: 0.08em;
-    --home-wide-gap: clamp(2.5rem, 7vmin, 4rem);
+    --home-wide-gap: clamp(1.5rem, 4vmin, 2.5rem);
     --home-right-gutter: clamp(1.25rem, 8%, 3rem);
     display: flex;
     flex-direction: column;
@@ -769,6 +774,7 @@ div.review_text,
 }
 
 .home-card .pronunciation {
+    font-size: clamp(1.15rem, 3.2vmin, 1.45rem);
     padding-top: 0;
     margin: 0;
 }
@@ -789,7 +795,7 @@ p.Details {
     font-size: clamp(1.575rem, 5.6vmin, 2.0125rem);
     font-style: normal;
     font-variant: normal;
-    font-weight: normal;
+    font-weight: 400;
     line-height: clamp(1.4, 1.5, 1.6);
     orphans: 1;
     page-break-after: auto;
@@ -866,7 +872,7 @@ h1.Name {
     font-size: calc(clamp(1.35rem, 4.8vmin, 1.725rem) - 20%);
     font-style: normal;
     font-variant: normal;
-    font-weight: 350;
+    font-weight: 400;
     line-height: 1.5;
     orphans: 1;
     page-break-after: auto;
@@ -1231,12 +1237,17 @@ div.test.home-card {
     max-width: 100%;
     overflow: visible;
     white-space: normal;
+    font-weight: 400;
 }
 
 .home-card .pronunciation__lead,
 .home-card .pronunciation__ipa-part,
 .home-card .pronunciation__final {
     white-space: nowrap;
+}
+
+.home-card .pronunciation > .pronunciation__lead {
+    margin-right: 0.2em;
 }
 
 .home-card p.Details.top {

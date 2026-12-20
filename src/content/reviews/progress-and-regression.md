@@ -92,7 +92,7 @@ publicationList:
   order: 10
 ---
 
-<p class="title" style="padding-left: 0; text-indent: 0; font-weight: bolder;">‘A path back’ to the future. Review of <i>Progress and Regression</i>, translated by Robert Savage. Harvard University Press, 2025. $35.00 (hardcover). 248pp. ISBN 9780674298019
+<p class="title" style="padding-left: 0; text-indent: 0; font-weight: var(--font-serif-bold-weight);">‘A path back’ to the future. Review of <i>Progress and Regression</i>, translated by Robert Savage. Harvard University Press, 2025. $35.00 (hardcover). 248pp. ISBN 9780674298019
 <br><br>
 Stevan Veljkovic, University of Oxford
 </p>

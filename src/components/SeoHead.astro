@@ -1,27 +1,34 @@
 ---
-import { absoluteUrl, formatTitle, site } from "../data/site";
+import {absoluteUrl, formatTitle, site} from "../data/site";
 import Analytics from "./Analytics.astro";
 import FaviconLinks from "./FaviconLinks.astro";
 import JsonLd from "./JsonLd.astro";
+import literataUpright from '@fontsource-variable/literata/files/literata-latin-wght-normal.woff2?url';
+import ipaLatin from '@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2?url';
+import ipaLatinExt from '@fontsource-variable/source-sans-3/files/source-sans-3-latin-ext-wght-normal.woff2?url';
+import literataItalic from '@fontsource-variable/literata/files/literata-latin-wght-italic.woff2?url';
+
+const preloadIpa = ['/', '/pronunciation', '/pronunciation/'].includes(Astro.url.pathname);
+const isPublications = ['/publications', '/publications/'].includes(Astro.url.pathname);
 
 interface Props {
-  title: string;
-  description?: string;
-  canonicalPath?: string;
-  ogType?: "website" | "article";
-  image?: string;
-  jsonLd?: unknown;
-  bodyClass?: string;
-  bodyStyle?: string;
+    title: string;
+    description?: string;
+    canonicalPath?: string;
+    ogType?: "website" | "article";
+    image?: string;
+    jsonLd?: unknown;
+    bodyClass?: string;
+    bodyStyle?: string;
 }
 
 const {
-  title,
-  description = site.description,
-  canonicalPath = "/",
-  ogType = "website",
-  image = site.image,
-  jsonLd,
+    title,
+    description = site.description,
+    canonicalPath = "/",
+    ogType = "website",
+    image = site.image,
+    jsonLd,
 } = Astro.props;
 
 const fullTitle = formatTitle(title);
@@ -30,11 +37,10 @@ const canonicalUrl = absoluteUrl(canonicalPath);
 const imageUrl = absoluteUrl(image);
 
 const objectTitle = title ?? site.siteName;
-
 ---
 
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
 <link
         rel="preload"
@@ -52,32 +58,49 @@ const objectTitle = title ?? site.siteName;
         crossorigin
 />
 
-<Analytics />
+<link
+        rel="preload"
+        href={literataUpright}
+        as="font"
+        type="font/woff2"
+        crossorigin="anonymous"
+/>
+
+{preloadIpa && [ipaLatin, ipaLatinExt].map((href) => (
+<link rel="preload" {href} as="font" type="font/woff2" crossorigin="anonymous"/>
+    ))}
+
+{isPublications && (
+<link rel="preload" href={literataItalic} as="font" type="font/woff2" crossorigin="anonymous"/>
+    )}
+
+<Analytics/>
 
 <title>{fullTitle}</title>
-<meta name="description" content={description} />
-<meta name="author" content={site.author} />
+<meta name="description" content={description}/>
+<meta name="author" content={site.author}/>
 
-<link rel="canonical" href={canonicalUrl} />
+<link rel="canonical" href={canonicalUrl}/>
 
-<meta property="og:title" content={objectTitle} />
-<meta property="og:description" content={description} />
-<meta property="og:url" content={canonicalUrl} />
-<meta property="og:type" content={ogType} />
-<meta property="og:image" content={imageUrl} />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:site_name" content={site.siteName} />
+<meta property="og:title" content={objectTitle}/>
+<meta property="og:description" content={description}/>
+<meta property="og:url" content={canonicalUrl}/>
+<meta property="og:type" content={ogType}/>
+<meta property="og:image" content={imageUrl}/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:site_name" content={site.siteName}/>
 
-<meta name="twitter:title" content={objectTitle} />
-<meta name="twitter:description" content={description} />
-<meta name="twitter:image" content={imageUrl} />
-<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={objectTitle}/>
+<meta name="twitter:description" content={description}/>
+<meta name="twitter:image" content={imageUrl}/>
+<meta name="twitter:card" content="summary_large_image"/>
 
-<link rel="me" href={site.orcid} />
-<link rel="me" href={site.scholar} />
-<link rel="me" href={site.github} />
+<link rel="me" href={site.orcid}/>
+<link rel="me" href={site.scholar}/>
+<link rel="me" href={site.github}/>
 
-<FaviconLinks />
+<FaviconLinks/>
 
-{jsonLd && <JsonLd data={jsonLd} />}
+{jsonLd &&
+<JsonLd data={jsonLd}/>}

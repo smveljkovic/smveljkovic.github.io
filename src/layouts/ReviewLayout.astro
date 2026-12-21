@@ -7,20 +7,21 @@ const {
     jsonLd,
     ogType,
     image,
-    } = Astro.props;
+} = Astro.props;
 ---
 
 <BaseLayout
-  title={title}
-  description={description}
-  canonicalPath={canonicalPath}
-  ogType={ogType}
-  image={image}
-  jsonLd={jsonLd}
-  bodyStyle="display:flex; flex-direction: column; justify-content:
+        title={title}
+        description={description}
+        canonicalPath={canonicalPath}
+        ogType={ogType}
+        image={image}
+        jsonLd={jsonLd}
+        preloadLiterataItalic={true}
+        bodyStyle="display:flex; flex-direction: column; justify-content:
 center; align-items: center; width: 100%; box-sizing: border-box; hyphens:manual; -webkit-font-smoothing:
 antialiased; -moz-osx-font-smoothing: grayscale;">
 
-  <slot />
+    <slot/>
 
 </BaseLayout>

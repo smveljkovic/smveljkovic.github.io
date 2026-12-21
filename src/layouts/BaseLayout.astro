@@ -17,6 +17,7 @@ interface Props {
     jsonLd?: unknown;
     bodyClass?: string;
     bodyStyle?: string;
+    preloadLiterataItalic?: boolean
 }
 
 const {
@@ -28,6 +29,7 @@ const {
     jsonLd,
     bodyClass,
     bodyStyle,
+    preloadLiterataItalic = false,
 } = Astro.props;
 ---
 
@@ -41,6 +43,7 @@ const {
             ogType={ogType}
             image={image}
             jsonLd={jsonLd}
+            preloadLiterataItalic={preloadLiterataItalic}
     />
     <slot name="head"/>
 </head>

@@ -20,6 +20,7 @@ interface Props {
     jsonLd?: unknown;
     bodyClass?: string;
     bodyStyle?: string;
+    preloadLiterataItalic?: boolean
 }
 
 const {
@@ -29,6 +30,7 @@ const {
     ogType = "website",
     image = site.image,
     jsonLd,
+    preloadLiterataItalic = false
 } = Astro.props;
 
 const fullTitle = formatTitle(title);
@@ -70,8 +72,14 @@ const objectTitle = title ?? site.siteName;
 <link rel="preload" {href} as="font" type="font/woff2" crossorigin="anonymous"/>
     ))}
 
-{isPublications && (
-<link rel="preload" href={literataItalic} as="font" type="font/woff2" crossorigin="anonymous"/>
+{(isPublications || preloadLiterataItalic) && (
+<link
+        rel="preload"
+        href={literataItalic}
+        as="font"
+        type="font/woff2"
+        crossorigin="anonymous"
+/>
     )}
 
 <Analytics/>
